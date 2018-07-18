@@ -1,6 +1,6 @@
 
-### Keep the app running in the background
-  > Default use `Auto` option, if it not works fine ,added to the battery optimization white list.
+### Use `Daily automatic update` option, it not works fine. 
+  > added to the battery optimization white list.
 
 - **AOSP** System, Open app settings, Follow the steps below:
 
@@ -20,3 +20,5 @@
     3. ![](https://raw.githubusercontent.com/liaoheng/BingWallpaper/image/emui_1.png)
     4. ![](https://raw.githubusercontent.com/liaoheng/BingWallpaper/image/emui_2.png)
     5. ![](https://raw.githubusercontent.com/liaoheng/BingWallpaper/image/emui_3.png)
+
+- The above is not works fine，try use `Daily update timer` option.
