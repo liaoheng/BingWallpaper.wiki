@@ -1,0 +1,1 @@
+It behaves differently in system, set the Home screen or Lock screen depends on whether the system supports it.
