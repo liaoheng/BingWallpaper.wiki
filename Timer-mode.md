@@ -1,0 +1,4 @@
+#### Introduction
+Task add to in the system timer, the advantage is no need for daemon service to save more power, and the disadvantage is unable on time or cannot run the task because it is controlled by the system.
+
+It behaves differently in systems that cannot, you can refer to this [link](https://github.com/liaoheng/BingWallpaper/blob/image/HELP.md).
