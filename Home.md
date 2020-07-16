@@ -1,1 +1,0 @@
-[HELP](https://github.com/liaoheng/BingWallpaper/blob/image/HELP.md)
